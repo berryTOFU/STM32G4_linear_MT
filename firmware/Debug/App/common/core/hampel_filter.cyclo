@@ -1,0 +1,5 @@
+../App/common/core/hampel_filter.c:21:6:hampelInit	2
+../App/common/core/hampel_filter.c:38:6:hampelReset	2
+../App/common/core/hampel_filter.c:65:9:hampelFilter	4
+../App/common/core/hampel_filter.c:106:13:sortBuf	4
+../App/common/core/hampel_filter.c:135:16:calcMedianAndMAD	3

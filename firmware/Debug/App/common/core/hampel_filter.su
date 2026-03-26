@@ -1,0 +1,5 @@
+../App/common/core/hampel_filter.c:21:6:hampelInit	24	static
+../App/common/core/hampel_filter.c:38:6:hampelReset	24	static
+../App/common/core/hampel_filter.c:65:9:hampelFilter	40	static
+../App/common/core/hampel_filter.c:106:13:sortBuf	24	static
+../App/common/core/hampel_filter.c:135:16:calcMedianAndMAD	160	static

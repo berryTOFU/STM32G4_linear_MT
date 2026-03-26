@@ -1,0 +1,9 @@
+../App/ap/modules/motor_util.c:4:10:SecToTicks	2
+../App/ap/modules/motor_util.c:11:10:TicksToSec	1
+../App/ap/modules/motor_util.c:17:9:RawTolerance1deg	3
+../App/ap/modules/motor_util.c:25:9:AngleFromRaw	6
+../App/ap/modules/motor_util.c:43:9:RawFromAngle	3
+../App/ap/modules/motor_util.c:57:9:ApplyMonotonicAngle	6
+../App/ap/modules/motor_util.c:78:13:DecideDirection	3
+../App/ap/modules/motor_util.c:84:9:CalcSoftStartSpeed	7
+../App/ap/modules/motor_util.c:104:9:CalcSoftStopSpeed	7

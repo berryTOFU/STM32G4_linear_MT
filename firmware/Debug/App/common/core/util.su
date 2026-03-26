@@ -1,0 +1,7 @@
+../App/common/core/util.c:7:10:utilConvert8ToU32	24	static
+../App/common/core/util.c:20:10:utilConvert8ToU16	24	static
+../App/common/core/util.c:78:7:smoothstep	16	static
+../App/common/core/util.c:84:6:utilUpdateCrc	24	static
+../App/common/core/util.c:95:10:calcCrc16	24	static
+../App/common/core/util.c:105:9:clampU8	16	static
+../App/common/core/util.c:112:9:absI32	16	static
